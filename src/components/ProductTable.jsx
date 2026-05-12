@@ -1,5 +1,4 @@
 import { Button, Table } from "@heroui/react";
-// import { DeleteModal } from "./DeleteModal";
 import Link from "next/link";
 import { DeleteModal } from "./DeleteModal";
 
@@ -22,10 +21,7 @@ export function ProductTable({ products }) {
                                 <Table.Cell>{product.price}</Table.Cell>
                                 <Table.Cell>{product.stock}</Table.Cell>
                                 <Table.Cell>
-                                    {/* 
-                                    /products/edit/21243423
 
-                                    */}
                                     <Link href={`/products/${product._id}/edit`}>
                                         <Button
 
